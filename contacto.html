@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Horario y contacto · Clínica Veterinaria Sada</title>
+  <meta name="description" content="Horario, dirección, mapa y cita por WhatsApp de Clínica Veterinaria Sada, Torrero (Zaragoza).">
+  <meta name="theme-color" content="#0e5c63">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <!-- LOGO: guarda el logo como img/logo.png. Si ya incluye el nombre, borra el <span> -->
+  <a class="brand" href="index.html"><img src="img/logo.png" alt="" onerror="this.remove()"><span>Clínica Veterinaria <strong>Sada</strong></span></a>
+  <a class="btn btn-small" href="tel:+34655251765">Llamar</a>
+  <nav class="nav" aria-label="Principal"><a href="index.html">Inicio</a><a href="servicios.html">Servicios</a><a href="la-clinica.html">La clínica</a><a href="contacto.html" aria-current="page">Contacto</a></nav>
+</header>
+<section class="hero page-hero"><div class="wrap"><p class="status" id="estado"></p><h1>Horario y contacto</h1><p class="lead">Llámanos, escríbenos o pide cita desde aquí.</p></div></section><main>
+<section class="section"><div class="wrap two-col top">
+  <div>
+    <h2>Horario</h2>
+    <table class="hours"><tbody>
+      <tr data-day="1"><th>Lunes</th><td>10:00–13:30 y 17:00–20:00</td></tr>
+      <tr data-day="2"><th>Martes</th><td>10:00–13:30 y 17:00–20:00</td></tr>
+      <tr data-day="3"><th>Miércoles</th><td>10:00–13:30 y 17:00–20:00</td></tr>
+      <tr data-day="4"><th>Jueves</th><td>10:00–13:30 y 17:00–20:00</td></tr>
+      <tr data-day="5"><th>Viernes</th><td>10:00–13:30 y 17:00–20:00</td></tr>
+      <tr data-day="6"><th>Sábado</th><td>Cerrado</td></tr>
+      <tr data-day="0"><th>Domingo</th><td>Cerrado</td></tr>
+    </tbody></table>
+    <h2 class="space">Dónde estamos</h2>
+    <address>C. de Fray Julián Garcés, 22<br>50007 Zaragoza (Torrero)</address>
+    <p><a class="phone" href="tel:+34655251765">655 25 17 65</a></p>
+    <div class="actions"><a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&query=Cl%C3%ADnica+Veterinaria+Sada+Fray+Juli%C3%A1n+Garc%C3%A9s+22+Zaragoza" target="_blank" rel="noopener">Cómo llegar</a></div>
+  </div>
+  <div>
+    <h2>Pide cita por WhatsApp</h2>
+    <p>Rellena los datos y se abrirá WhatsApp con el mensaje preparado. Nosotros te respondemos para confirmar.</p>
+    <form id="cita" class="form">
+      <label>Tu nombre<input name="nombre" required autocomplete="name"></label>
+      <label>Nombre de tu mascota<input name="mascota" required></label>
+      <label>Tipo de mascota<select name="especie"><option>perro</option><option>gato</option><option>otra mascota</option></select></label>
+      <label>Motivo de la consulta<textarea name="motivo" rows="3" required></textarea></label>
+      <button class="btn" type="submit">Abrir WhatsApp</button>
+    </form>
+  </div>
+</div></section>
+<section class="section section-tint"><div class="wrap"><iframe class="map" src="https://www.google.com/maps?q=Cl%C3%ADnica+Veterinaria+Sada,+Calle+Fray+Juli%C3%A1n+Garc%C3%A9s+22,+50007+Zaragoza&output=embed" title="Mapa: Clínica Veterinaria Sada" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div></section>
+<section class="section"><div class="wrap"><h2>Preguntas frecuentes</h2><div class="faq"><details><summary>¿Necesito cita para ir?</summary><p>Puedes llamarnos o escribirnos por WhatsApp y te decimos cuándo venir. Preguntar no te compromete a nada.</p></details><details><summary>¿Atendéis urgencias?</summary><p>Sí. Si tu mascota necesita atención urgente, llámanos al 655 25 17 65 y te indicamos qué hacer.</p></details><details><summary>¿Puedo bañar yo a mi perro?</summary><p>Sí, disponemos de un autoservicio de lavamascotas. También ofrecemos peluquería si prefieres que lo hagamos nosotros.</p></details></div></div></section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© <span id="anio">2026</span> Clínica Veterinaria Sada · C. de Fray Julián Garcés, 22, Zaragoza · <a href="tel:+34655251765">655 25 17 65</a></p>
+  </div>
+</footer>
+<div class="callbar"><a href="tel:+34655251765">Llamar</a><a href="https://wa.me/34655251765" target="_blank" rel="noopener">WhatsApp</a></div>
+<script src="script.js"></script>
+</body>
+</html>
